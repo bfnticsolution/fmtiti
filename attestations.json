@@ -499,13 +499,13 @@
         "statut": "valide",
         "expire_le": null
     },
-    {
+  {
     "id": "NTIC/FORM/2026/12/001",
     "participant": "BARRO Salimata",
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": "Très bien",
+    "mention": "Bien",
     "statut": "valide",
     "expire_le": null
   },
@@ -515,7 +515,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Passable",
     "statut": "valide",
     "expire_le": null
   },
@@ -525,7 +525,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Passable",
     "statut": "valide",
     "expire_le": null
   },
@@ -535,7 +535,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Excellent",
     "statut": "valide",
     "expire_le": null
   },
@@ -545,7 +545,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Assez bien",
     "statut": "valide",
     "expire_le": null
   },
@@ -555,7 +555,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Excellent",
     "statut": "valide",
     "expire_le": null
   },
@@ -565,7 +565,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Excellent",
     "statut": "valide",
     "expire_le": null
   },
@@ -575,7 +575,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Bien",
     "statut": "valide",
     "expire_le": null
   },
@@ -585,7 +585,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Assez bien",
     "statut": "valide",
     "expire_le": null
   },
@@ -595,7 +595,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Assez bien",
     "statut": "valide",
     "expire_le": null
   },
@@ -605,7 +605,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Assez bien",
     "statut": "valide",
     "expire_le": null
   },
@@ -615,7 +615,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Bien",
     "statut": "valide",
     "expire_le": null
   },
@@ -623,10 +623,10 @@
     "id": "NTIC/FORM/2026/12/013",
     "participant": "SAGNON Siaka",
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
-    "date_delivrance": "2026-12-14",
+    "date_delivrance": null,
     "lieu": "Banfora, Burkina Faso",
     "mention": null,
-    "statut": "valide",
+    "statut": "non_delivree",
     "expire_le": null
   },
   {
@@ -635,7 +635,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Passable",
     "statut": "valide",
     "expire_le": null
   },
@@ -643,10 +643,10 @@
     "id": "NTIC/FORM/2026/12/015",
     "participant": "SOULAMA Yanba",
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
-    "date_delivrance": "2026-12-14",
+    "date_delivrance": null,
     "lieu": "Banfora, Burkina Faso",
     "mention": null,
-    "statut": "valide",
+    "statut": "non_delivree",
     "expire_le": null
   },
   {
@@ -655,7 +655,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Assez bien",
     "statut": "valide",
     "expire_le": null
   },
@@ -665,7 +665,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Très bien",
     "statut": "valide",
     "expire_le": null
   },
@@ -675,7 +675,7 @@
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
     "date_delivrance": "2026-12-14",
     "lieu": "Banfora, Burkina Faso",
-    "mention": null,
+    "mention": "Excellent",
     "statut": "valide",
     "expire_le": null
   },
@@ -683,10 +683,10 @@
     "id": "NTIC/FORM/2026/12/019",
     "participant": "TRAORÉ Moussa",
     "formation": "Bureautique complète (Windows, Word, Excel, PowerPoint) & IA",
-    "date_delivrance": "2026-12-14",
+    "date_delivrance": null,
     "lieu": "Banfora, Burkina Faso",
     "mention": null,
-    "statut": "valide",
+    "statut": "en_attente",
     "expire_le": null
   }
 ]
